@@ -8,7 +8,7 @@ export interface SocialLink {
 export const SOCIAL_LINKS: SocialLink[] = [
   {
     label: 'GitHub',
-    url: 'https://github.com/devsecblueprint/devsecblueprint',
+    url: 'https://github.com/sebarouco/devsecblueprint',
     icon: 'github',
     description: 'Explore our projects and contribute',
   },

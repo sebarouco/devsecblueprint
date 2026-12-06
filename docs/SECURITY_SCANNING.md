@@ -228,7 +228,7 @@ Example of the required format:
 # appropriate and SSE-KMS would add cost without security benefit.
 # Owner: @<maintainer>. Re-evaluate if the bucket starts holding
 # user-uploaded or otherwise sensitive content.
-# See: https://github.com/devsecblueprint/devsecblueprint/issues/132
+# See: Security issue #132
 AVD-AWS-0132
 ```
 

@@ -512,7 +512,7 @@ export const FAQ_CATEGORIES: FAQCategory[] = [
         links: [
           {
             text: "Report an issue on GitHub",
-            href: "https://github.com/devsecblueprint/devsecblueprint/issues",
+            href: "https://github.com/sebarouco/devsecblueprint/issues",
             external: true,
           },
           { text: "Contact support", href: "/about/contact" },

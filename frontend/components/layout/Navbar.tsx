@@ -306,7 +306,7 @@ export function Navbar({
                 </a>
               )}
               <a 
-                href="https://github.com/devsecblueprint/devsecblueprint" 
+                href="https://github.com/sebarouco/devsecblueprint"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary-400 dark:hover:text-primary-400 transition-colors"
@@ -672,7 +672,7 @@ export function Navbar({
               <span>Discord</span>
             </a>
             <a 
-              href="https://github.com/devsecblueprint/devsecblueprint" 
+              href="https://github.com/sebarouco/devsecblueprint"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center space-x-2 py-2 text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary-400 dark:hover:text-primary-400 transition-colors"
