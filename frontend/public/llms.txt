@@ -10,7 +10,7 @@ The DevSec Blueprint is a learning platform that provides hands-on curriculum, c
 - Publisher: DevSec Blueprint LLC
 - Contact: https://devsecblueprint.com/about/contact
 - Discord: https://discord.gg/enMmUNq8jc
-- GitHub: https://github.com/devsecblueprint/devsecblueprint
+- GitHub: https://github.com/sebarouco/devsecblueprint
 - License: PolyForm Noncommercial License 1.0.0
 
 ## Public Pages

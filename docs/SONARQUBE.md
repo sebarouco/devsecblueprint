@@ -85,9 +85,7 @@ has not yet been produced for this repo (see *Known issues*).
 
 ### 1. Workflow fails on PRs without secret access (mitigated; pending merge)
 
-**Status:** Mitigated by PR
-[#129](https://github.com/devsecblueprint/devsecblueprint/pull/129) —
-pending merge as of 2026-05-12.
+**Status:** Mitigated by PR #129 — pending merge as of 2026-05-12.
 
 **Symptom:**
 
@@ -155,13 +153,13 @@ server-side via one of:
 After resolving, re-run the latest failed workflow:
 
 ```bash
-gh run rerun <run-id> --repo devsecblueprint/devsecblueprint --failed
+gh run rerun <run-id> --repo sebarouco/devsecblueprint --failed
 ```
 
 ## Change history
 
 | Date | Change | Commit / PR |
 |---|---|---|
-| 2026-05-12 | Initial `.github/workflows/sonarqube.yml` and `sonar-project.properties` added; action pinned to `@v6`, Temurin 17, quality-gate wait enabled, `paths-ignore` for `docs/**` and `**/*.md` | [#126](https://github.com/devsecblueprint/devsecblueprint/pull/126) / `b7afd6f` |
+| 2026-05-12 | Initial `.github/workflows/sonarqube.yml` and `sonar-project.properties` added; action pinned to `@v6`, Temurin 17, quality-gate wait enabled, `paths-ignore` for `docs/**` and `**/*.md` | PR #126 / `b7afd6f` |
 | 2026-05-12 | `sonar.projectKey` updated to the auto-generated server-side key `devsecblueprint_devsecblueprint_4b382cb2-...`; removed `sonar.projectName` and `sonar.organization` (self-hosted SonarQube, not SonarCloud) | `54cc949` |
-| 2026-05-12 | (pending) Guard against fork PRs and Dependabot PRs that cannot access secrets; add `workflow_dispatch` with a `ref` input for on-demand scans | [#129](https://github.com/devsecblueprint/devsecblueprint/pull/129) |
+| 2026-05-12 | (pending) Guard against fork PRs and Dependabot PRs that cannot access secrets; add `workflow_dispatch` with a `ref` input for on-demand scans | PR #129 |

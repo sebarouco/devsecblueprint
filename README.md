@@ -71,4 +71,4 @@ See:
 
 Please review the [Contributing Guidelines](./CONTRIBUTING.md) before opening a pull request, then join the [Discord Server](https://discord.gg/enMmUNq8jc) to connect with maintainers and contributors.
 
-[View the Contributors Graph](https://github.com/devsecblueprint/devsecblueprint/graphs/contributors).
+[View the Contributors Graph](https://github.com/sebarouco/devsecblueprint/graphs/contributors).

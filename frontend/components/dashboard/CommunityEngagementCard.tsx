@@ -48,7 +48,7 @@ export function CommunityEngagementCard() {
             </svg>
           }
           label="Raise an Issue"
-          href="https://github.com/devsecblueprint/devsecblueprint/issues"
+          href="https://github.com/sebarouco/devsecblueprint/issues"
           external={true}
           ariaLabel="Raise an issue on GitHub (opens in new tab)"
         />
@@ -104,7 +104,7 @@ export function CommunityEngagementCard() {
             </svg>
           }
           label="Star on GitHub"
-          href="https://github.com/devsecblueprint/devsecblueprint"
+          href="https://github.com/sebarouco/devsecblueprint"
           external={true}
           ariaLabel="Star the project on GitHub (opens in new tab)"
         />
