@@ -340,7 +340,21 @@ jobs:
             echo "::warning::$lcov not found; skipping lcov re-root."
           fi
 
+      - name: Check SonarQube secrets
+        id: sonar-secrets
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+          SONAR_HOST_URL: ${{ secrets.SONAR_HOST_URL }}
+        run: |
+          if [ -z "$SONAR_TOKEN" ] || [ -z "$SONAR_HOST_URL" ]; then
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::SONAR_TOKEN or SONAR_HOST_URL is not configured; skipping SonarQube scan."
+          else
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Run SonarQube Scan
+        if: steps.sonar-secrets.outputs.available == 'true'
         uses: SonarSource/sonarqube-scan-action@v8
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
@@ -355,7 +369,11 @@ jobs:
           {
             echo "## SonarQube Scan"
             echo ""
-            echo "- Host: ${{ secrets.SONAR_HOST_URL }}"
+            if [ "${{ steps.sonar-secrets.outputs.available }}" == "true" ]; then
+              echo "- Host: ${{ secrets.SONAR_HOST_URL }}"
+            else
+              echo "- Status: skipped (SONAR_TOKEN or SONAR_HOST_URL not configured)"
+            fi
             echo "- Ref: \`${{ github.ref }}\`"
             echo "- Commit: \`${{ github.sha }}\`"
           } >> "$GITHUB_STEP_SUMMARY"
